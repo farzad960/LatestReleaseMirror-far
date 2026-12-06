@@ -226,7 +226,7 @@ sha256sum FILE_NAME
 
 ### themadorg--madmail
 
-🔗 [source](https://github.com/themadorg/madmail) – [<code><small>v2.47.4</small></code>](https://github.com/themadorg/madmail/releases/tag/v2.47.4)
+🔗 [source](https://github.com/themadorg/madmail) – [<code><small>v2.47.5</small></code>](https://github.com/themadorg/madmail/releases/tag/v2.47.5)
 
 | File | Size | Download |
 |------|------|----------|
