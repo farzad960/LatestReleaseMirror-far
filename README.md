@@ -226,12 +226,12 @@ sha256sum FILE_NAME
 
 ### themadorg--madmail
 
-🔗 [source](https://github.com/themadorg/madmail) – [<code><small>v2.49.0</small></code>](https://github.com/themadorg/madmail/releases/tag/v2.49.0)
+🔗 [source](https://github.com/themadorg/madmail) – [<code><small>v2.49.2</small></code>](https://github.com/themadorg/madmail/releases/tag/v2.49.2)
 
 | File | Size | Download |
 |------|------|----------|
-| `madmail-linux-amd64.tar.gz` | 29.8 MB | [⬇️ Download](https://raw.githubusercontent.com/farzad960/LatestReleaseMirror-far/main/releases/themadorg/madmail/madmail-linux-amd64.tar.gz) |
-| `madmail-windows-amd64.tar.gz` | 36.8 MB | [⬇️ Download](https://raw.githubusercontent.com/farzad960/LatestReleaseMirror-far/main/releases/themadorg/madmail/madmail-windows-amd64.tar.gz) |
+| `madmail-linux-amd64.tar.gz` | 30.1 MB | [⬇️ Download](https://raw.githubusercontent.com/farzad960/LatestReleaseMirror-far/main/releases/themadorg/madmail/madmail-linux-amd64.tar.gz) |
+| `madmail-windows-amd64.tar.gz` | 37.1 MB | [⬇️ Download](https://raw.githubusercontent.com/farzad960/LatestReleaseMirror-far/main/releases/themadorg/madmail/madmail-windows-amd64.tar.gz) |
 
 ---
 
